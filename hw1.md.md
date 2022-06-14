@@ -1,5 +1,5 @@
 ## 程式碼
-```
+```c
 #include <assert.h>
 #include "compiler.h"
 
@@ -144,7 +144,7 @@ void parse() {
   tokenIdx = 0;
   PROG();
 }
-```c
+```
 
 ## 輸出結果
 ```
