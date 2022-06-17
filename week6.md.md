@@ -19,8 +19,8 @@
 ```
 gcc -S footbar.c -o foobar_mac.s
 gcc -S --verbose-asm footbar.c -o foobar_mac.s
-gcc -O3                                       # GCC可以根據 CPU 的架構，進行最佳化處理，編譯出效能更好的執行檔，可用的選項有 -O（跟 -O1 相同）、-O2 與 -O3，
-                                               數字越高代表最佳化的程度越高，許多專案在編譯正式版的時候，都會使用 -O2 進行最佳化。
+gcc -O3                        
+# GCC可以根據 CPU 的架構，進行最佳化處理，編譯出效能更好的執行檔，可用的選項有 -O（跟 -O1 相同）、-O2 與 -O3，數字越高代表最佳化的程度越高，許多專案在編譯正式版的時候，都會使用 -O2 進行最佳化。
 gcc -c -fPIC
 gcc -c -o test.o test.c
 gcc -S -o test.s test.c
