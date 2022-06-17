@@ -291,3 +291,6 @@ ninja
 ```
 
 #### 失敗>直接cmake ..會找不到ninja,額外安裝ninja後,出現 C compiler錯誤
+
+---
+資料來源 https://hackmd.io/@sysprog/SySTMXPvl
