@@ -54,5 +54,32 @@
 
     * 例如:Windows Server 系列、macOS、UNIX
 
+## Linux
+
+- Linux的基本架構，Linux 一切皆檔案 ![image](https://user-images.githubusercontent.com/80060615/174232613-b11322f9-0aa8-4429-89a3-68f2d019bb27.png)
+- Linux中檔案相關的系統呼叫
+- `open()、read()、write()、lseek()、stat()、opendir()、readdir()`
+
+![image](https://user-images.githubusercontent.com/80060615/174232666-70d7d432-47eb-4b27-a636-91308fa86791.png)
+
+### Linux 行程管理
+
+> 行程管理
+
+- 使用 `fork()` 分叉出新行程
+- 使用 `execvp(prog, arg_list)` 將新行程替換為另一個程式(會把現在運行程式停掉，執行其他指令或程式)
+
+> 執行緒
+
+- 使用 `pthread` 函式庫
+- 使用 `pthread_create()` 建立新執行緒
+- 使用 `sleep()` 暫停一段時間
+
+## Linux 指令
+
+- `ps`: 可以查看行程
+- `ps -all` : 可以在Linux系統裡面看到所有的行程，作業系統的TTY通常是??，作業系統使用fork可以創造出多個行程，行程管理系統利用多工，讓很多行程可以一起運行。
+- `kill PID`: 可以針對行程的PID做刪除
+- `gcc file -lpthread`: 使用gcc編譯file，有用thread函式庫
 ---
 參考資料 https://www.hlbh.hlc.edu.tw/resource/openfid.php?id=30764
