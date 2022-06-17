@@ -1,4 +1,4 @@
-聲明 修改自魏仲彥、蔡宗霖、李韋德、直屬學姊的github 筆記
+聲明 修改自魏仲彥、蔡宗霖、李韋德、直屬的github 筆記
 * [week1.md](https://github.com/al2698/sp/wiki/week1.md)
 * [week2.md](https://github.com/al2698/sp/wiki/week2.md)
 * [week3.md](https://github.com/al2698/sp/wiki/week3.md)
