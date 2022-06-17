@@ -15,6 +15,28 @@ c4 編譯完成後，會產生一種《機器碼》放在記憶體內，然後 �
 - 可以用 -o 儲存目的檔
 - 可以用 -u 印出與 -r 執行目的檔
 
+自我編譯
+
+c6.c程式碼裡面有一段，是讓程式可以自我編譯的關鍵
+
+```
+int vm(int argc, char **argv) {
+  int *t;
+  // 虛擬機: setup stack
+  bp = sp = (int *)((int)sp + poolsz);
+  *--sp = EXIT;     // call exit if main returns
+  *--sp = PSH; t = sp;
+  *--sp = argc;     // 把 argc,argv 放入堆疊，這樣 main(argc,argv) 才能取得到
+  *--sp = (int)argv; 
+  *--sp = (int)t;   // 推入返回點，於是最後 RET 時會跳回 t=sp 指定的位址，接著呼叫 EXIT 離開。
+  return run(pc, bp, sp);
+}
+```
+
+> ./c6 c6.c test/sum.c bp是紀錄點，他的後面一位是返回地址
+
+![image](https://user-images.githubusercontent.com/79677951/173849239-78bbeb17-7854-467b-a82a-bb029503a2b0.png)
+
 延伸虛擬機
 
 - 加入 WRIT 指令做檔案寫入
