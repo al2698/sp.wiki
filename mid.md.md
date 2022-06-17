@@ -132,6 +132,8 @@ auc_roc(y_test, y_pre_RF)
 ## 結果
 ![image](https://user-images.githubusercontent.com/62693539/174268809-a5e2f951-9b24-4b1b-af6d-e0f3fa328a0c.png)
 
+感覺不是很精準，accuracy連0.8都不到，應該還有很多優化的空間。
+
 # 利用sklearn.linear_model
 
 ## 程式碼
