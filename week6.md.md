@@ -44,6 +44,15 @@ gcc -O3 -c add.c -o add  // 最小化程式碼
 objdump -d add
 ```
 
+使用 `--help` 選項查看 `objdump` 有哪些功能可用:
+```
+objdump --help
+```
+objdump 僅有兩大功能:
+
+`-D`: 反組譯
+`-S`: 將 ELF 反組譯並與 C Source code 混合輸出
+因為 elf 檔案非常複雜，可以參考陳鍾誠老師的[教學文章](http://ccckmit.wikidot.com/lk:objfile)。
 
 
 ## 資料來源
