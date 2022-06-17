@@ -1,4 +1,4 @@
-參考 https://developer.mozilla.org/zh-TW/docs/Web/JavaScript/Guide/Regular_Expressions
+參考 [1](https://developer.mozilla.org/zh-TW/docs/Web/JavaScript/Guide/Regular_Expressions)[2](https://www.slideshare.net/ccckmit/8-128033149)
 
 ## 語法理論
 
