@@ -1,4 +1,4 @@
-參考[[開放電腦計畫 -- 系統程式](http://ccckmit.github.io/ss/htm/book.htm)](http://ccckmit.github.io/ss/htm/book.htm) 
+參考[開放電腦計畫 -- 系統程式](http://ccckmit.github.io/ss/htm/book.htm) 
 
 ## C 觀念
 
