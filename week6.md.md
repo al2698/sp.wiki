@@ -59,6 +59,6 @@ objdump 僅有兩大功能:
 
 ## 資料來源
 
-- [[用Open Source工具開發軟體: 新軟體開發關念](http://www.study-area.org/cyril/opentools/opentools/gcc.html)](http://www.study-area.org/cyril/opentools/opentools/gcc.html)
-- [[重要的選項或旗標(FLAGS)](http://www.study-area.org/cyril/opentools/opentools/x864.html)](http://www.study-area.org/cyril/opentools/opentools/x864.html)
+- [用Open Source工具開發軟體: 新軟體開發關念](http://www.study-area.org/cyril/opentools/opentools/gcc.html)
+- [重要的選項或旗標(FLAGS)](http://www.study-area.org/cyril/opentools/opentools/x864.html)
 - [組譯器與連結器 (下)](https://ithelp.ithome.com.tw/articles/10267308)
