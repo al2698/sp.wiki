@@ -53,3 +53,6 @@
     * 網路作業系統(NOS，Network operating system多人使用的作業系統允許多個使用者共用電腦的硬體資源，通常用來作為伺服器使用的網路作業系統，探集中式的管理方式，負責整個網路軟硬體資源的分配與管理。
 
     * 例如:Windows Server 系列、macOS、UNIX
+
+---
+參考資料 https://www.hlbh.hlc.edu.tw/resource/openfid.php?id=30764
