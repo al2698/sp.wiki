@@ -1,3 +1,5 @@
+參考 https://developer.mozilla.org/zh-TW/docs/Web/JavaScript/Guide/Regular_Expressions
+---
 ## 語法理論
 
 - 高階語言的核心式 " 語法理論 "
