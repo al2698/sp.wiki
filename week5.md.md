@@ -1,3 +1,4 @@
+修改自 [stayjay筆記](https://github.com/stayjay/sp110b/wiki/week5)
 ## c6 編譯器 是陳鍾誠修改自 c4 的衍生作品。
 
 c4 是 Robert Swierczek 寫的一個小型 C 語言編譯器，全部 527 行的原始碼都在 c4.c 裏 。
