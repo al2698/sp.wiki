@@ -1,3 +1,4 @@
+參考 魏仲彥筆記
 ## 程式碼解說 03-compiler
 
 `gcc genEnlish.c rlib.c` : 生成執行檔案 a.exe
