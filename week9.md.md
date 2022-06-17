@@ -56,7 +56,7 @@
 
 ## Linux
 
-- Linux的基本架構，Linux 一切皆檔案 ![image](https://user-images.githubusercontent.com/80060615/174232613-b11322f9-0aa8-4429-89a3-68f2d019bb27.png)
+- Linux的基本架構，Linux 萬物皆檔案 ![image](https://user-images.githubusercontent.com/80060615/174232613-b11322f9-0aa8-4429-89a3-68f2d019bb27.png)
 - Linux中檔案相關的系統呼叫
 - `open()、read()、write()、lseek()、stat()、opendir()、readdir()`
 
